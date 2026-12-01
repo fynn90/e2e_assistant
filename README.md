@@ -3,6 +3,8 @@
 > e2e_assistant 是一个本地优先的 Web E2E 测试 Agent 平台：把结构化测试用例交给 AI Agent，自动生成、静态校验并执行 Playwright 脚本，同时把人工审阅与确认保留在闭环中。
 > 它解决的是「测试人员不熟悉 Playwright、开发人员维护脚本成本高、AI 生成的测试代码不可直接信任」这三类问题，让端到端测试从手写代码变成「描述意图 → 审阅产物 → 本地执行」。
 
+![e2e_assistant 工作台首页：Skill 管理](docs/images/homepage.png)
+
 ---
 
 ## 1. 项目定位
